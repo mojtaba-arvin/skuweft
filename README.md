@@ -1,4 +1,36 @@
-# GitHub Repository Bootstrap
+# SkuWeft
+
+**Status: candidate shared capability — product implementation and release readiness are deferred.**
+
+SkuWeft is the proposed canonical home for reusable commerce-catalog enrichment components: SKU/entity identity matching, multimodal product attributes, taxonomy mapping primitives, listing-quality signals, and visual product retrieval from seller-provided images, video, voice, and text.
+
+**Distribution principle: PACKAGE/EXTEND first.** Prefer versioned libraries, SDKs, adapters, and stable contracts consumed inside product-owned workflows. Do not create a standalone hosted service or duplicate domain policy unless separate deployment/versioning is justified by real consumer requirements.
+
+This repository is a prepared engineering foundation only. It does not currently implement catalog extraction, SKU matching, taxonomy mapping, ranking, inventory decisions, listing publication, or visual retrieval. No confirmed consumer adoption, production dataset, benchmark, or external catalog integration is connected.
+
+## Ownership and consumer boundaries
+
+- Consumers own their domain taxonomy, ranking, inventory, pricing, and transaction policy.
+- SkuWeft may provide reusable identity/enrichment primitives and traceable evidence, not consumer-specific decisions.
+- Planning consumer mappings are not confirmed adopters.
+- No consumer dependency or integration is assumed available until its maintainer, contract, version, permissions, and operational status are verified.
+
+## Readiness gates
+
+Implementation and release remain deferred until:
+- A canonical accountable maintainer and support commitment are named.
+- At least two actual consumers confirm the shared capability and requirements.
+- A stable versioned API/schema, supported runtimes, dependency policy, compatibility, and deprecation strategy are defined.
+- Consumer-facing conformance fixtures and acceptance tests exist.
+- SKU identity ambiguity, conflicting attributes, missing provenance, duplicate products, locale/taxonomy differences, and multimodal uncertainty are handled explicitly.
+- Data rights, image/video/voice permissions, privacy, retention, tenant boundaries, and source provenance are documented.
+- Evidence demonstrates that a package/SDK/adapter is the smallest suitable distribution form.
+
+**Naming status:** SkuWeft is a provisional planning identity, not trademark-cleared.
+
+Do not claim consumer adoption, extraction accuracy, visual retrieval performance, or production readiness. No ranking, inventory, pricing, or transaction policy is owned here.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
